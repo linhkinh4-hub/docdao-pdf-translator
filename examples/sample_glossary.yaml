@@ -1,0 +1,13 @@
+# Mau bang thuat ngu rieng (tuy chon, truyen qua `--glossary examples/sample_glossary.yaml`)
+# Cac thuat ngu hoc thuat cot loi cua Doc Dao duoc nap tu dong tu may chu ban quyen.
+
+domain: "Công nghệ & Khoa học"
+tone: "Học thuật / Chuyên môn sáng rõ, mạch lạc, giữ đúng nghĩa gốc"
+extra_rules:
+  - "Giữ nguyên ký hiệu toán học, biến số và công thức."
+  - "Không nhồi thuật ngữ tiếng Anh trong ngoặc đơn quá 1 lần khi mới xuất hiện."
+
+terms:
+  "Artificial Intelligence": "Trí tuệ nhân tạo"
+  "Machine Learning": "Học máy"
+  "Neural Network": "Mạng nơ-ron"
